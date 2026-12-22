@@ -1,0 +1,25 @@
+{
+  "name": "odt-privacy-pdf-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to inspect OpenDocument Text (.odt) archives for tracked changes, hidden comments, author metadata, and remote external links before converting to PDF locally.",
+  "type": "module",
+  "bin": {
+    "odt-privacy-pdf-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "odt",
+    "opendocument",
+    "libreoffice",
+    "odt-to-pdf",
+    "privacy",
+    "metadata",
+    "tracked-changes",
+    "cli",
+    "offline"
+  ],
+  "homepage": "https://www.pdffields.com/odt-to-pdf",
+  "license": "MIT"
+}
